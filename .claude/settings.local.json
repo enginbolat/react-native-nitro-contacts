@@ -5,7 +5,31 @@
       "WebFetch(domain:nitro.margelo.com)",
       "WebFetch(domain:github.com)",
       "Bash(npx react-native config:*)",
-      "Bash(npx expo prebuild:*)"
+      "Bash(npx expo prebuild:*)",
+      "Bash(bun run:*)",
+      "Bash(npx tsc:*)",
+      "Bash(bun install:*)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "Bash(git clone:*)",
+      "Bash(xcodebuild:*)",
+      "Bash(./gradlew assembleDebug:*)",
+      "Bash(git -C /Users/engin.bolat/Desktop/react-native-nitro-contacts diff HEAD)",
+      "Bash(git -C /Users/engin.bolat/Desktop/react-native-nitro-contacts diff --stat HEAD)",
+      "Bash(git -C /Users/engin.bolat/Desktop/react-native-nitro-contacts diff HEAD -- .gitignore)",
+      "Bash(git -C /Users/engin.bolat/Desktop/react-native-nitro-contacts diff HEAD -- README.md)",
+      "Bash(git -C /Users/engin.bolat/Desktop/react-native-nitro-contacts diff HEAD -- packages/react-native-nitro-contacts/package.json)",
+      "Bash(git -C /Users/engin.bolat/Desktop/react-native-nitro-contacts diff HEAD -- packages/react-native-nitro-contacts/app.plugin.js)",
+      "Bash(git -C /Users/engin.bolat/Desktop/react-native-nitro-contacts diff HEAD -- packages/react-native-nitro-contacts/NitroContacts.podspec)",
+      "Bash(git -C /Users/engin.bolat/Desktop/react-native-nitro-contacts diff HEAD -- packages/react-native-nitro-contacts/README.md)",
+      "Bash(git -C /Users/engin.bolat/Desktop/react-native-nitro-contacts show HEAD:packages/react-native-nitro-contacts/scripts/inject-nitro-ios.js)",
+      "Bash(git -C /Users/engin.bolat/Desktop/react-native-nitro-contacts show HEAD:packages/react-native-nitro-contacts/plugin/src/index.ts)",
+      "Bash(git -C /Users/engin.bolat/Desktop/react-native-nitro-contacts diff HEAD -- apps/example/App.tsx)",
+      "Bash(pod install)",
+      "Bash(bun ios:*)",
+      "Bash(npx expo run:ios:*)",
+      "Bash(node --version:*)",
+      "Bash(node -p:*)",
+      "Bash(ls:*)"
     ]
   }
 }

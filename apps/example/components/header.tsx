@@ -1,5 +1,5 @@
 import { View, TouchableOpacity, Text, StyleSheet } from 'react-native'
-import { Contact } from 'react-native-nitro-contacts'
+import type { Contact } from '@enginnblt/react-native-nitro-contacts'
 
 type Props = {
     contacts: Contact[]
