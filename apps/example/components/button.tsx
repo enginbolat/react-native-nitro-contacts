@@ -2,12 +2,13 @@ import { TouchableOpacity, Text, StyleSheet } from "react-native"
 
 type Props = {
     onPress: () => void
+    title?: string
 }
 
-export default function Button({ onPress }: Props) {
+export default function Button({ onPress, title = 'Grant Permission' }: Props) {
     return (
         <TouchableOpacity style={styles.button} onPress={onPress}>
-            <Text style={styles.buttonText}>Grant Permission</Text>
+            <Text style={styles.buttonText}>{title}</Text>
         </TouchableOpacity>
     )
 }
