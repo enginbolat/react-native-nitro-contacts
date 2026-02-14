@@ -29,6 +29,19 @@ export default function App() {
     )
   }
 
+  if (status === PermissionStatus.LIMITED) {
+    return (
+      <View style={styles.center}>
+        <Text style={styles.title}>Limited Access</Text>
+        <Text style={styles.subtitle}>
+          Only some contacts are available. Grant full access to see all contacts.
+        </Text>
+        <Button onPress={requestPermission} title="Request Full Access" />
+        <Button onPress={refresh} title="Continue with Limited" />
+      </View>
+    )
+  }
+
   if (status !== PermissionStatus.GRANTED) {
     return (
       <View style={styles.center}>
