@@ -174,29 +174,33 @@ class HybridContacts : HybridContactsSpec() {
             }
 
             CommonDataKinds.Phone.CONTENT_ITEM_TYPE -> {
-              val number = c.getStringSafe(idxPhoneNumber) ?: return@use
-              val type = c.getIntSafe(idxPhoneType) ?: CommonDataKinds.Phone.TYPE_OTHER
-              val label = c.getStringSafe(idxPhoneLabel)
-              builder.phoneNumbers.add(
-                LabeledValue(
-                  id = contactId.toString(),
-                  label = resolvePhoneLabel(type, label),
-                  value = number
+              val number = c.getStringSafe(idxPhoneNumber)
+              if (number != null) {
+                val type = c.getIntSafe(idxPhoneType) ?: CommonDataKinds.Phone.TYPE_OTHER
+                val label = c.getStringSafe(idxPhoneLabel)
+                builder.phoneNumbers.add(
+                  LabeledValue(
+                    id = contactId.toString(),
+                    label = resolvePhoneLabel(type, label),
+                    value = number
+                  )
                 )
-              )
+              }
             }
 
             CommonDataKinds.Email.CONTENT_ITEM_TYPE -> {
-              val address = c.getStringSafe(idxEmailAddress) ?: return@use
-              val type = c.getIntSafe(idxEmailType) ?: CommonDataKinds.Email.TYPE_OTHER
-              val label = c.getStringSafe(idxEmailLabel)
-              builder.emails.add(
-                LabeledValue(
-                  id = contactId.toString(),
-                  label = resolveEmailLabel(type, label),
-                  value = address
+              val address = c.getStringSafe(idxEmailAddress)
+              if (address != null) {
+                val type = c.getIntSafe(idxEmailType) ?: CommonDataKinds.Email.TYPE_OTHER
+                val label = c.getStringSafe(idxEmailLabel)
+                builder.emails.add(
+                  LabeledValue(
+                    id = contactId.toString(),
+                    label = resolveEmailLabel(type, label),
+                    value = address
+                  )
                 )
-              )
+              }
             }
 
             CommonDataKinds.StructuredPostal.CONTENT_ITEM_TYPE -> {
@@ -217,17 +221,19 @@ class HybridContacts : HybridContactsSpec() {
             }
 
             CommonDataKinds.Website.CONTENT_ITEM_TYPE -> {
-              val url = c.getStringSafe(idxWebUrl) ?: return@use
-              val type = c.getIntSafe(idxWebType)
-                ?: CommonDataKinds.Website.TYPE_OTHER
-              val label = c.getStringSafe(idxWebLabel)
-              builder.urlAddresses.add(
-                LabeledValue(
-                  id = contactId.toString(),
-                  label = resolveWebLabel(type, label),
-                  value = url
+              val url = c.getStringSafe(idxWebUrl)
+              if (url != null) {
+                val type = c.getIntSafe(idxWebType)
+                  ?: CommonDataKinds.Website.TYPE_OTHER
+                val label = c.getStringSafe(idxWebLabel)
+                builder.urlAddresses.add(
+                  LabeledValue(
+                    id = contactId.toString(),
+                    label = resolveWebLabel(type, label),
+                    value = url
+                  )
                 )
-              )
+              }
             }
 
             CommonDataKinds.Note.CONTENT_ITEM_TYPE -> {

@@ -5,7 +5,14 @@
       "WebFetch(domain:nitro.margelo.com)",
       "WebFetch(domain:github.com)",
       "Bash(npx react-native config:*)",
-      "Bash(npx expo prebuild:*)"
+      "Bash(npx expo prebuild:*)",
+      "Bash(bun run:*)",
+      "Bash(npx tsc:*)",
+      "Bash(bun install:*)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "Bash(git clone:*)",
+      "Bash(xcodebuild:*)",
+      "Bash(./gradlew assembleDebug:*)"
     ]
   }
 }

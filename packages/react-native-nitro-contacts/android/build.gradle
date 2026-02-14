@@ -136,7 +136,8 @@ dependencies {
   //noinspection GradleDynamicVersion
   implementation "com.facebook.react:react-native:+"
 
-  // Add a dependency on NitroModules
+  // NitroModules is a peer dependency - the consuming app must include it
+  // Users must add react-native-nitro-modules to their package.json
   implementation project(":react-native-nitro-modules")
 }
 
