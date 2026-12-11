@@ -5,7 +5,19 @@
       "WebFetch(domain:nitro.margelo.com)",
       "WebFetch(domain:github.com)",
       "Bash(npx react-native config:*)",
-      "Bash(npx expo prebuild:*)"
+      "Bash(npx expo prebuild:*)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "Bash(gh api:*)",
+      "WebFetch(domain:api.github.com)",
+      "WebFetch(domain:www.npmjs.com)",
+      "WebFetch(domain:docs.expo.dev)",
+      "WebFetch(domain:kitten.sh)",
+      "WebFetch(domain:shift.infinite.red)",
+      "WebFetch(domain:microsoft.github.io)",
+      "WebFetch(domain:medium.com)",
+      "WebFetch(domain:jindal-rohit018.medium.com)",
+      "WebFetch(domain:www.callstack.com)",
+      "Bash(git -C /Users/enginbolat/Desktop/react-native-nitro-contacts status -- packages/react-native-nitro-contacts/scripts/)"
     ]
   }
 }
